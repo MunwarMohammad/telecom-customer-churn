@@ -13,3 +13,9 @@ env/
 # OS
 .DS_Store
 Thumbs.db
+
+# Model artifacts
+*.pkl
+*.joblib
+*.h5
+
